@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dutta Restaurant | Authentic Bengali Cuisine</title>
+    <link rel="stylesheet" href="scss/main.css">
+    <style>
+        /* A quick style to align the two hero buttons side-by-side */
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #ffffff;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .btn-outline:hover {
+            background: #ffffff;
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Custom SVG Logo -->
+        <a href="index.html" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12C22 12 19 18 12 18C5 18 2 12 2 12C2 12 5 6 12 6C19 6 22 12 22 12Z"></path>
+                <circle cx="17" cy="12" r="1.5" fill="#c0392b"></circle>
+                <path d="M2 12L7 9"></path>
+                <path d="M2 12L7 15"></path>
+            </svg>
+            <span>Dutta Restaurant</span>
+        </a>
+        <nav>
+            <button class="menu-toggle" aria-label="Open menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html" style="color: #c0392b;">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="custom-thali.html">Custom Thali</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="team.html">Team</a></li> <!-- NEW LINK -->
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>The True Taste of Bengal</h1>
+                <p>Experience authentic recipes passed down through generations in Kolkata.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="button">Explore Our Menu</a>
+                    <!-- NEW BUTTON TO OPEN MODAL -->
+                    <button id="open-modal" class="btn-outline">Book a Table</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-dishes">
+            <h2>Our Bengali Specialties</h2>
+            <div class="grid-container">
+                <div class="dish-card">
+                    <img src="https://b.zmtcdn.com/data/pictures/3/20436793/9a17f7668b5f70018111c8be9fe4ef8b_featured_v2.jpg" alt="Bengali Thali" style="width: 100%; height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 10px;">
+                    <h3>Mahabhoj Thali</h3>
+                    <p>A grand feast featuring rice, dal, bhaja, two curries, chutney, and papad.</p>
+                </div>
+                <div class="dish-card">
+                    <img src="https://www.playfulcooking.com/wp-content/uploads/2023/04/bhapa-Ilish-02.jpg" alt="Traditional Fish Curry" style="width: 100%; height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 10px;">
+                    <h3>Shorshe Ilish</h3>
+                    <p>The iconic Hilsa fish cooked in a pungent, rich mustard gravy.</p>
+                </div>
+                <div class="dish-card">
+                    <img src="https://www.chezshuchi.com/images/rasgulla11.JPG" alt="Rosogolla" style="width: 100%; height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 10px;">
+                    <h3>Classic Rosogolla</h3>
+                    <p>Spongy, melt-in-your-mouth cottage cheese dumplings soaked in sugar syrup.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- ============================================== -->
+    <!-- THE SMART RESERVATION MODAL (Hidden by default)-->
+    <!-- ============================================== -->
+    <div id="reservation-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button class="close-btn" id="close-modal">&times;</button>
+            <h2>Book a Table</h2>
+            <p>Join us for an unforgettable Bengali feast.</p>
+            
+            <form id="reservation-form">
+                <div class="form-group">
+                    <label for="res-name">Full Name</label>
+                    <input type="text" id="res-name" required placeholder="e.g., Ritam De">
+                </div>
+                <div class="form-group">
+                    <label for="res-guests">Number of Guests</label>
+                    <input type="number" id="res-guests" required min="1" max="20" placeholder="e.g., 4">
+                </div>
+                <div class="form-group">
+                    <label for="res-date">Date</label>
+                    <input type="date" id="res-date" required>
+                </div>
+                <div class="form-group">
+                    <label for="res-time">Time</label>
+                    <select id="res-time" required>
+                        <option value="">Select a time...</option>
+                        <option value="12:00 PM">12:00 PM (Lunch)</option>
+                        <option value="1:30 PM">1:30 PM (Lunch)</option>
+                        <option value="7:00 PM">7:00 PM (Dinner)</option>
+                        <option value="8:30 PM">8:30 PM (Dinner)</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Confirm Reservation</button>
+            </form>
+            
+            <!-- Success Message (Hidden by default) -->
+            <div id="success-message" class="success-message hidden">
+                <h3>🎉 Table Reserved!</h3>
+                <p>We look forward to hosting you at Dutta Restaurant.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dutta Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

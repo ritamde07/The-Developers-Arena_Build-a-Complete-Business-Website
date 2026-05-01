@@ -1,0 +1,67 @@
+@use 'variables' as *;
+
+header {
+  background-color: $secondary-color;
+  color: $white;
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: $primary-color;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+
+    a {
+      color: $white;
+      text-decoration: none;
+      font-weight: 500;
+      
+      &:hover {
+        color: $primary-color;
+      }
+    }
+  }
+
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: $white;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+}
+
+.featured-dishes {
+  padding: 40px 5%;
+  text-align: center;
+
+  h2 {
+    margin-bottom: 30px;
+    color: $secondary-color;
+  }
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr; 
+  }
+}

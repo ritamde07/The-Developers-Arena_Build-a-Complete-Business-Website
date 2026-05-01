@@ -1,0 +1,24 @@
+@use "sass:color";
+
+/* Updated Bengali Theme Colors */
+$primary-color: #c0392b; /* Deep traditional red */
+$secondary-color: #5d4037; /* Earthy terracotta brown */
+$text-color: #333333;
+$light-bg: #fffdf5; /* Warm cream background */
+$white: #ffffff;
+$font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+@mixin button-style {
+  display: inline-block;
+  background-color: $primary-color;
+  color: $white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: color.adjust($primary-color, $lightness: -10%);
+  }
+}

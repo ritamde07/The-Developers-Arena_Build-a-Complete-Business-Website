@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Your Own Thali | Dutta Restaurant</title>
+    <link rel="stylesheet" href="scss/main.css">
+    <style>
+        /* Making the options panel scrollable so the page doesn't get too long */
+        .options-panel {
+            max-height: 80vh;
+            overflow-y: auto;
+            padding-right: 15px;
+        }
+        /* Custom scrollbar for the menu */
+        .options-panel::-webkit-scrollbar { width: 8px; }
+        .options-panel::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 4px; }
+        .options-panel::-webkit-scrollbar-thumb { background: #c0392b; border-radius: 4px; }
+        .options-panel::-webkit-scrollbar-thumb:hover { background: #a93226; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12C22 12 19 18 12 18C5 18 2 12 2 12C2 12 5 6 12 6C19 6 22 12 22 12Z"></path>
+                <circle cx="17" cy="12" r="1.5" fill="#c0392b"></circle>
+                <path d="M2 12L7 9"></path>
+                <path d="M2 12L7 15"></path>
+            </svg>
+            <span>Dutta Restaurant</span>
+        </a>
+        <nav>
+            <button class="menu-toggle" aria-label="Open menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="custom-thali.html" style="color: #c0392b;">Custom Thali</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- The Beautiful Hero Banner -->
+        <div class="page-header" style="text-align: center; padding: 120px 20px; background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('https://i.pinimg.com/474x/62/a1/c5/62a1c5f602fe192fb912e951e99cf4ac.jpg'); background-size: cover; background-position: center; color: #ffffff;">
+            <h1 style="color: #ffc107; font-size: 3.8rem; margin-bottom: 15px; font-weight: bold; letter-spacing: 1px;">Nijer Thali</h1>
+            <p style="font-size: 1.3rem; max-width: 650px; margin: 0 auto; line-height: 1.6; color: #f8f9fa;">Design your perfect traditional Bengali feast from our complete kitchen.</p>
+        </div>
+
+        <section class="customizer-section">
+            <div class="customizer-container">
+                
+                <!-- LEFT SIDE: FULL MENU OPTIONS -->
+                <div class="options-panel">
+                    <!-- 1. Base Course -->
+                    <div class="option-category">
+                        <h2>1. Rice & Breads (Bhaat o Ruti)</h2>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Plain Basmati Rice" data-price="40"> <span class="item-details">Plain Basmati Rice</span> <span class="item-price">₹40</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Basanti Pulao" data-price="50"> <span class="item-details">Basanti Pulao</span> <span class="item-price">₹50</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Jeera Rice" data-price="60"> <span class="item-details">Jeera Rice</span> <span class="item-price">₹60</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Luchi (4 pcs)" data-price="30"> <span class="item-details">Luchi (4 pcs)</span> <span class="item-price">₹30</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Koraishutir Kochuri (2 pcs)" data-price="25"> <span class="item-details">Koraishutir Kochuri (Peas)</span> <span class="item-price">₹25</span></label>
+                    </div>
+
+                    <!-- 2. Starters & Fritters -->
+                    <div class="option-category">
+                        <h2>2. Starters & Fritters (Bhaja o Torkari)</h2>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Begun Bhaja" data-price="10"> <span class="item-details">Begun Bhaja (Fried Eggplant)</span> <span class="item-price">₹10</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Jhur Juhure Alu Bhaja" data-price="60"> <span class="item-details">Jhur Juhure Alu Bhaja</span> <span class="item-price">₹60</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Postor Bora (4 pcs)" data-price="100"> <span class="item-details">Postor Bora (Poppy Seed Fritters)</span> <span class="item-price">₹100</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Mochar Chop (2 pcs)" data-price="50"> <span class="item-details">Mochar Chop (Banana Flower)</span> <span class="item-price">₹50</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Bhetki Fish Fry (1 pc)" data-price="80"> <span class="item-details">Bhetki Fish Fry</span> <span class="item-price">₹80</span></label>
+                    </div>
+
+                    <!-- 3. Dal & Veggies -->
+                    <div class="option-category">
+                        <h2>3. Dal & Vegetables (Niramish)</h2>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Sona Moong Dal" data-price="30"> <span class="item-details">Sona Moong Dal</span> <span class="item-price">₹30</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Cholar Dal with Narkel" data-price="40"> <span class="item-details">Cholar Dal with Narkel (Coconut)</span> <span class="item-price">₹40</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Shukto" data-price="60"> <span class="item-details">Shukto (Traditional Mixed Veg)</span> <span class="item-price">₹60</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Aloo Posto" data-price="60"> <span class="item-details">Aloo Posto</span> <span class="item-price">₹60</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Dhokar Dalna" data-price="80"> <span class="item-details">Dhokar Dalna</span> <span class="item-price">₹80</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Echorer Dalna" data-price="70"> <span class="item-details">Echorer Dalna (Raw Jackfruit)</span> <span class="item-price">₹70</span></label>
+                    </div>
+
+                    <!-- 4. Fish & Seafood -->
+                    <div class="option-category">
+                        <h2>4. Fish & Seafood (Maach)</h2>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Shorshe Bhapa Ilish" data-price="250"> <span class="item-details">Shorshe Bhapa Ilish</span> <span class="item-price">₹250</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Chingri Malai Curry" data-price="220"> <span class="item-details">Chingri Malai Curry</span> <span class="item-price">₹220</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Bhetki Paturi" data-price="150"> <span class="item-details">Bhetki Paturi (Banana Leaf Wrapped)</span> <span class="item-price">₹150</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Katla Kalia" data-price="150"> <span class="item-details">Katla Kalia</span> <span class="item-price">₹150</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Pabda Macher Jhal" data-price="200"> <span class="item-details">Pabda Macher Jhal</span> <span class="item-price">₹200</span></label>
+                    </div>
+
+                    <!-- 5. Meat -->
+                    <div class="option-category">
+                        <h2>5. Meat (Mangsho)</h2>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Mutton Kosha" data-price="350"> <span class="item-details">Mutton Kosha</span> <span class="item-price">₹350</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Sunday Mutton Jhool" data-price="320"> <span class="item-details">Sunday Mutton Jhool (Light Curry)</span> <span class="item-price">₹320</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Chicken Kosha" data-price="220"> <span class="item-details">Chicken Kosha</span> <span class="item-price">₹220</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Chicken Dakbungalow" data-price="250"> <span class="item-details">Chicken Dakbungalow (with Egg & Potato)</span> <span class="item-price">₹250</span></label>
+                    </div>
+
+                    <!-- 6. Desserts & Drinks -->
+                    <div class="option-category">
+                        <h2>6. Sweet Endings & Drinks (Mishti o Paniyo)</h2>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Kancha Aamer Chutney & Papad" data-price="35"> <span class="item-details">Kancha Aamer Chutney & Papad</span> <span class="item-price">₹35</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Tomato Khejur Chutney" data-price="30"> <span class="item-details">Tomato Khejur Chutney</span> <span class="item-price">₹30</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Mishti Doi" data-price="25"> <span class="item-details">Mishti Doi</span> <span class="item-price">₹25</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Rasgulla (2 pcs)" data-price="20"> <span class="item-details">Rasgulla (2 pcs)</span> <span class="item-price">₹20</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Nolen Gurer Sandesh (2 pcs)" data-price="20"> <span class="item-details">Nolen Gurer Sandesh (Seasonal)</span> <span class="item-price">₹20</span></label>
+                        <label class="thali-item"><input type="checkbox" class="thali-checkbox" data-name="Gondhoraj Ghol" data-price="70"> <span class="item-details">Gondhoraj Ghol (Refreshing Drink)</span> <span class="item-price">₹70</span></label>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE: THE PLATE (STICKY CART) -->
+                <div class="plate-panel">
+                    <div class="plate-card">
+                        <h2>Your Plate</h2>
+                        <ul id="plate-list" class="plate-list">
+                            <li class="empty-state">Your plate is empty. Start adding items!</li>
+                        </ul>
+                        <div class="plate-total">
+                            <span>Grand Total:</span>
+                            <span id="total-price">₹0</span>
+                        </div>
+                        <button class="order-btn">Confirm & Order</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 30px; background: #2c1e16; color: #f4e8d1;">
+        <p>&copy; 2026 Dutta Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

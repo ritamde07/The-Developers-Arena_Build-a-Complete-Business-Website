@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Dutta Restaurant</title>
+    <link rel="stylesheet" href="scss/main.css">
+    <style>
+        /* Special layout rules just for this massive menu */
+        .thali-grid { grid-template-columns: 1fr; } /* Thalis need more space to read */
+        .mahabhoj-card {
+            background-color: #fff8e7; /* Golden highlight */
+            border: 2px solid #c0392b; /* Red border */
+            grid-column: 1 / -1; /* Spans the whole width */
+        }
+        .mahabhoj-card h3 { color: #c0392b !important; font-size: 1.5rem; }
+        .sub-heading { color: #5d4037; font-size: 1.3rem; margin: 20px 0 10px 0; border-bottom: 1px solid #ddd; padding-bottom: 5px;}
+        .menu-item p { line-height: 1.5; }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Custom SVG Logo -->
+        <a href="index.html" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12C22 12 19 18 12 18C5 18 2 12 2 12C2 12 5 6 12 6C19 6 22 12 22 12Z"></path>
+                <circle cx="17" cy="12" r="1.5" fill="#c0392b"></circle>
+                <path d="M2 12L7 9"></path>
+                <path d="M2 12L7 15"></path>
+            </svg>
+            <span>Dutta Restaurant</span>
+        </a>
+        <nav>
+            <button class="menu-toggle" aria-label="Open menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" style="color: #c0392b;">Menu</a></li>
+                <li><a href="custom-thali.html">Custom Thali</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="team.html">Team</a></li> <!-- NEW LINK -->
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="menu-page">
+        <div class="page-header">
+            <h1>Our Grand Menu</h1>
+            <p>A true culinary journey through the heart of Bengal.</p>
+        </div>
+
+        <!-- 1. STARTERS & SNACKS -->
+        <section class="menu-category">
+            <h2>Starters & Snacks (Jol Khabar)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><div class="item-info"><h3>Crispy Beguni</h3></div><span class="price">₹10</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Kolkata Bhetki Fish Fry</h3></div><span class="price">₹80</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Luchi & Alur Dom</h3></div><span class="price">₹50</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Posto Bora</h3></div><span class="price">₹50</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Jhur Juhure Alu Bhaja</h3></div><span class="price">₹60</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Egg Devil</h3></div><span class="price">₹20</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Koraishutir Kochuri & Alur Dom</h3></div><span class="price">₹70</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Green Salad</h3></div><span class="price">₹30</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Papad</h3></div><span class="price">₹5</span></div>
+            </div>
+        </section>
+
+        <!-- 2. MAIN COURSE -->
+        <section class="menu-category">
+            <h2>Main Course</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><div class="item-info"><h3>Basmati Rice</h3></div><span class="price">₹40</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Basanti Pulao</h3></div><span class="price">₹50</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Dudh Shukto</h3></div><span class="price">₹60</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Sona Moong Dal with Fish Head</h3></div><span class="price">₹30</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Bhetki Macher Paturi</h3></div><span class="price">₹150</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Shorshe Bhapa Ilish</h3></div><span class="price">₹250</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Aloo Posto</h3></div><span class="price">₹60</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Muri Ghonto</h3></div><span class="price">₹80</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Daab Chingri</h3></div><span class="price">₹200</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Chicken Kosha</h3></div><span class="price">₹220</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Mutton Kosha</h3></div><span class="price">₹280</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Mochar Ghonto</h3></div><span class="price">₹80</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Chingri Malai Curry</h3></div><span class="price">₹130</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Chitol Macher Muitha</h3></div><span class="price">₹180</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Katla Kalia</h3></div><span class="price">₹150</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Doi Katla</h3></div><span class="price">₹180</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Niramish Paneer</h3></div><span class="price">₹120</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Dhokar Dalna</h3></div><span class="price">₹80</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Chhanar Kofta</h3></div><span class="price">₹100</span></div>
+            </div>
+        </section>
+
+        <!-- 3. THALI -->
+        <section class="menu-category">
+            <h2>Traditional Thalis</h2>
+            
+            <h3 class="sub-heading">Vegetarian Thali</h3>
+            <div class="menu-grid thali-grid">
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h3>Veg Thali</h3>
+                        <p>Water, Aam Panna, Crispy Beguni, Luchi, Koraishutir Kochuri & Alur Dom, Green Salad, Posto Bora, Basmati Rice, Dudh Shukto, Sona Moong Dal, Jhur Juhure Alu Bhaja, Aloo Posto, Mochar Ghonto, Basanti Pulao, Niramish Paneer, Dhokar Dalna, Chhanar Kofta, Kancha Aamer Chutney, Papad, Rasgulla, Nolen Gurer Sandesh, Mishti Doi, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹450</span>
+                </div>
+            </div>
+
+            <h3 class="sub-heading">Non-Vegetarian Thalis</h3>
+            <div class="menu-grid thali-grid">
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h3>Ilish Thali</h3>
+                        <p>Water, Aam Panna, Coldrinks, Egg Devil, Koraishutir Kochuri & Alur Dom, Green Salad, Posto Bora, Basmati Rice, Dudh Shukto, Sona Moong Dal with Fish Head, Jhur Juhure Alu Bhaja, Aloo Posto, Mochar Ghonto, Shorshe Bhapa Ilish, Daab Chingri, Chingri Malai Curry, Chitol Macher Muitha, Kancha Aamer Chutney, Papad, Rasgulla, Sitabhog, Mishti Doi, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹600</span>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h3>Chicken Thali</h3>
+                        <p>Water, Aam Panna, Daber Jol, Kolkata Bhetki Fish Fry, Koraishutir Kochuri & Alur Dom, Green Salad, Posto Bora, Basmati Rice, Dudh Shukto, Sona Moong Dal with Fish Head, Jhur Juhure Alu Bhaja, Aloo Posto, Muri Ghonto, Daab Chingri, Chitol Macher Muitha, Basanti Pulao, Chicken Kosha, Kancha Aamer Chutney, Papad, Rasgulla, Mihidana, Mishti Doi, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹650</span>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h3>Mutton Thali</h3>
+                        <p>Water, Gondhoraj Doi Ghol, Daber Jol, Kolkata Bhetki Fish Fry, Koraishutir Kochuri & Alur Dom, Green Salad, Posto Bora, Basmati Rice, Dudh Shukto, Sona Moong Dal with Fish Head, Jhur Juhure Alu Bhaja, Aloo Posto, Muri Ghonto, Daab Chingri, Chitol Macher Muitha, Basanti Pulao, Mutton Kosha, Kancha Aamer Chutney, Papad, Rasgulla, Sarbhaja, Mishti Doi, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹750</span>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h3>Katla Thali</h3>
+                        <p>Water, Aam Panna, Gondhoraj Doi Ghol, Kolkata Bhetki Fish Fry, Koraishutir Kochuri & Alur Dom, Green Salad, Posto Bora, Basmati Rice, Dudh Shukto, Sona Moong Dal with Fish Head, Jhur Juhure Alu Bhaja, Aloo Posto, Mochar Ghonto, Katla Kalia, Doi Katla, Daab Chingri, Chingri Malai Curry, Chitol Macher Muitha, Kancha Aamer Chutney, Papad, Rasgulla, Sarpuria, Mishti Doi, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹500</span>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h3>Bhetki Thali</h3>
+                        <p>Water, Aam Panna, Gondhoraj Doi Ghol, Kolkata Bhetki Fish Fry, Koraishutir Kochuri & Alur Dom, Green Salad, Posto Bora, Basmati Rice, Dudh Shukto, Sona Moong Dal with Fish Head, Jhur Juhure Alu Bhaja, Aloo Posto, Mochar Ghonto, Bhetki Macher Paturi, Daab Chingri, Chingri Malai Curry, Chitol Macher Muitha, Kancha Aamer Chutney, Papad, Rasgulla, Pantua, Mishti Doi, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹550</span>
+                </div>
+            </div>
+
+            <h3 class="sub-heading">The Grand Feast</h3>
+            <div class="menu-grid thali-grid">
+                <div class="menu-item mahabhoj-card">
+                    <div class="item-info">
+                        <h3>Mahabhoj Thali (The Ultimate Experience)</h3>
+                        <p>Water, Coldrinks, Daber Jol, Aam Panna, Gondhoraj Doi Ghol, Crispy Beguni, Egg Devil, Kolkata Bhetki Fish Fry, Luchi, Koraishutir Kochuri & Alur Dom, Posto Bora, Green Salad, Basmati Rice, Dudh Shukto, Sona Moong Dal with Fish Head, Jhur Juhure Alu Bhaja, Aloo Posto, Muri Ghonto, Mochar Ghonto, Niramish Paneer, Dhokar Dalna, Chhanar Kofta, Bhetki Macher Paturi, Shorshe Bhapa Ilish, Daab Chingri, Chingri Malai Curry, Chitol Macher Muitha, Katla Kalia, Doi Katla, Basanti Pulao, Chicken Kosha, Mutton Kosha, Kancha Aamer Chutney, Papad, Rasgulla, Sitabhog, Mihidana, Moa, Sarbhaja, Sarpuria, Nolen Gurer Sandesh, Mishti Doi, Payesh, Misti Paan.</p>
+                    </div>
+                    <span class="price">₹1000</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. DESSERTS -->
+        <section class="menu-category">
+            <h2>Desserts (Mishti)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><div class="item-info"><h3>Rasgulla</h3></div><span class="price">₹10</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Langcha</h3></div><span class="price">₹8</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Sitabhog</h3></div><span class="price">₹12</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Mihidana</h3></div><span class="price">₹12</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Moa</h3></div><span class="price">₹10</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Pantua</h3></div><span class="price">₹10</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Sarbhaja</h3></div><span class="price">20</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Sarpuria</h3></div><span class="price">₹20</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Mishti Doi</h3></div><span class="price">₹25</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Kancha Aamer Chutney</h3></div><span class="price">₹30</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Payesh</h3></div><span class="price">₹15</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Nolen Gurer Sandesh</h3></div><span class="price">₹10</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Misti Paan</h3></div><span class="price">₹10</span></div>
+            </div>
+        </section>
+
+        <!-- 5. BEVERAGES -->
+        <section class="menu-category">
+            <h2>Beverages (Paniyo)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><div class="item-info"><h3>Mineral Water</h3></div><span class="price">₹20</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Cold Drinks</h3></div><span class="price">₹40</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Daber Jol (Tender Coconut Water)</h3></div><span class="price">₹50</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Aam Panna</h3></div><span class="price">₹60</span></div>
+                <div class="menu-item"><div class="item-info"><h3>Gondhoraj Doi Ghol</h3></div><span class="price">₹100</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dutta Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

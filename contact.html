@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservations | Dutta Restaurant</title>
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body>
+    <header>
+        <!-- Custom SVG Logo -->
+        <a href="index.html" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12C22 12 19 18 12 18C5 18 2 12 2 12C2 12 5 6 12 6C19 6 22 12 22 12Z"></path>
+                <circle cx="17" cy="12" r="1.5" fill="#c0392b"></circle>
+                <path d="M2 12L7 9"></path>
+                <path d="M2 12L7 15"></path>
+            </svg>
+            <span>Dutta Restaurant</span>
+        </a>
+        <nav>
+            <button class="menu-toggle" aria-label="Open menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="custom-thali.html">Custom Thali</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="contact.html" style="color: #c0392b;">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Book a Table</h1>
+            <p>We would love to host you. Reserve your spot below.</p>
+        </div>
+
+        <section class="contact-section">
+            <div class="contact-info">
+                <h3>Location & Hours</h3>
+                <p><strong>Address:</strong> Baruipur - Kulpi Rd, near Rashmaath, Puratan Bazar, Subuddhipur, Baruipur, West Bengal 700144</p>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Hours:</strong> Mon - Sun: 11:00 AM - 11:00 PM</p>
+            </div>
+
+            <div class="form-container" style="text-align: center; padding: 40px 0;">
+                <!-- THIS BUTTON OPENS THE MODAL -->
+                <button id="open-modal" class="button" style="font-size: 1.2rem; padding: 15px 35px;">Book a Table</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================== -->
+    <!-- THE SMART RESERVATION MODAL (Hidden by default)-->
+    <!-- ============================================== -->
+    <div id="reservation-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button class="close-btn" id="close-modal">&times;</button>
+            <h2>Book a Table</h2>
+            <p>Join us for an unforgettable Bengali feast.</p>
+            
+            <form id="reservation-form">
+                <div style="margin-bottom: 15px; text-align: left;">
+                    <label for="res-name" style="display: block; margin-bottom: 5px; font-weight: bold; color: #555;">Full Name</label>
+                    <input type="text" id="res-name" required placeholder="e.g., Ritam De" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; font-family: inherit;">
+                </div>
+                
+                <div style="margin-bottom: 15px; text-align: left;">
+                    <label for="res-guests" style="display: block; margin-bottom: 5px; font-weight: bold; color: #555;">Number of Guests</label>
+                    <input type="number" id="res-guests" required min="1" max="20" placeholder="e.g., 4" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; font-family: inherit;">
+                </div>
+                
+                <div style="margin-bottom: 15px; text-align: left;">
+                    <label for="res-date" style="display: block; margin-bottom: 5px; font-weight: bold; color: #555;">Date</label>
+                    <input type="date" id="res-date" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; font-family: inherit;">
+                </div>
+                
+                <div style="margin-bottom: 25px; text-align: left;">
+                    <label for="res-time" style="display: block; margin-bottom: 5px; font-weight: bold; color: #555;">Time</label>
+                    <select id="res-time" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; font-family: inherit; background-color: white;">
+                        <option value="">Select a time...</option>
+                        <option value="12:00 PM">12:00 PM (Lunch)</option>
+                        <option value="1:30 PM">1:30 PM (Lunch)</option>
+                        <option value="7:00 PM">7:00 PM (Dinner)</option>
+                        <option value="8:30 PM">8:30 PM (Dinner)</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="submit-btn" style="background: #c0392b; color: white; padding: 15px; border: none; border-radius: 4px; width: 100%; font-size: 1.1rem; cursor: pointer; font-weight: bold;">Confirm Reservation</button>
+            </form>
+            
+            <!-- Success Message (Hidden until form is submitted) -->
+            <div id="success-message" class="success-message hidden" style="text-align: center; padding: 30px 0;">
+                <h3 style="color: #16a34a; font-size: 1.8rem; margin-bottom: 10px;">🎉 Table Reserved!</h3>
+                <p style="color: #555; font-size: 1.1rem;">We look forward to hosting you at Dutta Restaurant.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dutta Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
